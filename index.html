@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Mares de Motim</title>
+<meta name="description" content="Jogo de piratas de mundo aberto para celular: 8 mares, 104 cidades, batalhas navais, abordagens e uma família para resgatar.">
+<meta property="og:title" content="Mares de Motim">
+<meta property="og:description" content="Jogo de piratas de mundo aberto para celular: 8 mares, 104 cidades, batalhas navais, abordagens e uma família para resgatar.">
+<meta name="theme-color" content="#042733">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6b78'/%3E%3Cpath d='M33 9v34H12C22 36 30 24 33 9zM37 17c9 6 14 15 15 26H37z' fill='%23fff'/%3E%3Cpath d='M8 47h48l-7 9H16z' fill='%23ffc23d'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800&family=Sansita+Swashed:wght@700;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="g">
+  <canvas id="gl"></canvas><canvas id="c"></canvas>
+  <div id="hud" hidden>
+    <div id="stats"></div>
+    <div id="where"></div><button id="goal"></button>
+    <div id="tools"><button id="bFam" aria-label="Família"></button><button id="bScroll" aria-label="Mapas de tesouro"></button><button id="bMap" aria-label="Carta da região"></button><button id="bMenu" aria-label="Menu"></button></div>
+    <div id="parch" hidden><canvas></canvas><div id="parchT"></div></div>
+    <div id="chips"></div>
+  </div>
+  <div id="bat" hidden>
+    <div class="bar me"></div><div class="bar foe"></div><div id="wind"></div>
+    <div id="ammo"></div>
+    <button id="fire" aria-label="Fogo"><svg viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="44"/><circle class="z" cx="50" cy="50" r="44" pathLength="100"/><circle class="p" cx="50" cy="50" r="44" pathLength="100"/></svg><b>Fogo</b></button>
+    <button id="board" hidden>Abordar!</button>
+  </div>
+  <div id="due" hidden><div id="duM"><i></i><u></u></div><div id="duC"></div><div id="duF"><b></b><i></i><small></small></div><div id="duH"></div><button id="kd" class="kb" aria-label="Esquivar"><svg viewBox="0 0 24 24"><path d="M4 7l6 5-6 5M12 7l6 5-6 5" stroke="currentColor" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Esquivar</b></button><button id="kb" class="kb" aria-label="Defender"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v5c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10V6z" stroke="currentColor" stroke-width="2.300" fill="none" stroke-linejoin="round"/></svg><b>Defender</b></button><button id="kp" class="kb" aria-label="Pistola"><svg viewBox="0 0 24 24"><path d="M3 8h16v4h-8l-2 2-2 6H4l1.500-7.500z" fill="currentColor"/></svg><b>Pistola</b></button><button id="ka" class="kb" aria-label="Atacar"><svg viewBox="0 0 24 24"><path d="M20.500 3.500L19 9l-8.500 8.500-4-4L15 5z" fill="currentColor"/><path d="M4.500 12.500l7 7M7 17l-3.500 3.500" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/></svg></button></div>
+  <div id="veil"></div><div id="banner"></div><div id="toasts"></div>
+  <div id="panel" hidden></div>
+  <div id="title">
+    <h1>Mares de Motim</h1>
+    <p id="tag">Eles roubaram seu navio. O mar inteiro sabe onde está o ouro.</p>
+    <div id="load"><i></i></div><div id="tb" hidden></div><p id="ver"></p><p id="turn">Vire o celular de lado para jogar.</p>
+  </div>
+</div>
+<script src="mundo.js"></script><script src="jogo.js"></script>
+</body>
+</html>

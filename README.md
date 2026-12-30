@@ -1,0 +1,36 @@
+# Mares de Motim
+
+Versão **1.0.0**
+
+Jogo de piratas de mundo aberto para jogar no celular, com o aparelho deitado. São 8 mares, 104 cidades, batalhas navais, abordagens com espada e pistola, cercos a fortes, comércio e caça ao tesouro. Tudo para reencontrar a família que o traidor Vargas vendeu.
+
+## Arquivos
+
+| Arquivo | O que é |
+| --- | --- |
+| `index.html` | página do jogo |
+| `estilo.css` | visual da interface |
+| `mundo.js` | geração do relevo, regiões, cidades e síntese dos sons |
+| `jogo.js` | navegação, batalhas, portos, família, som e gráficos |
+
+Não há etapa de build, imagens nem arquivos de áudio: tudo é gerado no aparelho.
+
+## Rodar no computador
+
+Abra um servidor na pasta e acesse `http://localhost:8000`:
+
+    python3 -m http.server 8000
+
+## Publicar na Vercel
+
+1. Em vercel.com, **Add New > Project** e importe este repositório.
+2. Em **Framework Preset**, deixe **Other**. Não preencha build nem pasta de saída.
+3. **Deploy**. Cada mudança enviada ao GitHub publica sozinha.
+
+## Versão
+
+O número fica em `VERSAO`, em `jogo.js`. Ele aparece na tela inicial e no diário do capitão.
+
+## Jogo salvo
+
+O progresso fica no navegador do aparelho. Limpar os dados do site apaga o jogo salvo.
