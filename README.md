@@ -1,6 +1,6 @@
 # Mares de Motim
 
-Versão **1.0.0**
+Versão **1.1.0**
 
 Jogo de piratas de mundo aberto para jogar no celular, com o aparelho deitado. São 8 mares, 104 cidades, batalhas navais, abordagens com espada e pistola, cercos a fortes, comércio e caça ao tesouro. Tudo para reencontrar a família que o traidor Vargas vendeu.
 
