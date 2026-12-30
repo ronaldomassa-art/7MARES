@@ -1,4 +1,4 @@
-/* Mares de Motim v1.1.0: mundo (relevo, regiões, cidades) e síntese de som. Roda na página e também como worker. */
+/* Mares de Motim v1.2.0: mundo (relevo, regiões, cidades) e síntese de som. Roda na página e também como worker. */
 'use strict';
 /* ===== MUNDO: geração do terreno, marcos e cidades =====
    O mapa é FIXO (mesma semente sempre). Só os tesouros mudam. */

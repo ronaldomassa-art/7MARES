@@ -1,6 +1,6 @@
 # Mares de Motim
 
-Versão **1.1.0**
+Versão **1.2.0**
 
 Jogo de piratas de mundo aberto para jogar no celular, com o aparelho deitado. São 8 mares, 104 cidades, batalhas navais, abordagens com espada e pistola, cercos a fortes, comércio e caça ao tesouro. Tudo para reencontrar a família que o traidor Vargas vendeu.
 
@@ -11,9 +11,10 @@ Jogo de piratas de mundo aberto para jogar no celular, com o aparelho deitado. S
 | `index.html` | página do jogo |
 | `estilo.css` | visual da interface |
 | `mundo.js` | geração do relevo, regiões, cidades e síntese dos sons |
+| `manifest.json`, `sw.js`, `icone-*.png` | fazem o jogo instalar como aplicativo e abrir sem internet |
 | `jogo.js` | navegação, batalhas, portos, família, som e gráficos |
 
-Não há etapa de build, imagens nem arquivos de áudio: tudo é gerado no aparelho.
+Não há etapa de build, imagens de cenário nem arquivos de áudio: tudo é gerado no aparelho.
 
 ## Rodar no computador
 
@@ -33,4 +34,4 @@ O número fica em `VERSAO`, em `jogo.js`. Ele aparece na tela inicial e no diár
 
 ## Jogo salvo
 
-O progresso fica no navegador do aparelho. Limpar os dados do site apaga o jogo salvo.
+O progresso fica no navegador do aparelho. Limpar os dados do site apaga o jogo salvo. No menu **Salvar**, **Copiar jogo** e **Colar jogo** levam o progresso para outro aparelho ou endereço.
