@@ -1,5 +1,5 @@
 /* Mares de Motim: permite instalar e jogar sem internet. Com internet, busca sempre a versão mais nova. */
-const CACHE = 'mares-1.8.0', FILES = ['./', 'index.html', 'estilo.css', 'mundo.js', 'jogo.js', 'manifest.json', 'icone-192.png', 'icone-512.png'];
+const CACHE = 'mares-1.9.1', FILES = ['./', 'index.html', 'estilo.css', 'mundo.js', 'jogo.js', 'manifest.json', 'icone-192.png', 'icone-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
