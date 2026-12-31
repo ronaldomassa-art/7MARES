@@ -1,4 +1,4 @@
-/* Mares de Motim v1.6.0: mundo (relevo, regiões, cidades) e síntese de som. Roda na página e também como worker. */
+/* Mares de Motim v1.7.0: mundo (relevo, regiões, cidades) e síntese de som. Roda na página e também como worker. */
 'use strict';
 /* ===== MUNDO: geração do terreno, marcos e cidades =====
    O mapa é FIXO (mesma semente sempre). Só os tesouros mudam. */
@@ -222,7 +222,7 @@ const M0 = [
 const V0 = [[4300, 1350, 1100], [8650, 5400, 900]];
 const RF0 = [[6900, 5000, 900], [3130, 2870, 420], [6640, 1230, 480], [2420, 3720, 600], [6340, 2590, 520]];
 
-const SUB0 = [['Costa da Garra', 900, 1700], ['Delta Verde', 1200, 4900], ['Baía Funda', 1700, 2900], ['Ilha do Vulcão', 4300, 1350], ['Os Três Dentes', 3130, 2870], ['Grande Dente', 5100, 3500], ['Ilha do Gancho', 6750, 1200], ['As Gêmeas', 8230, 2850], ['Colar de Pérolas', 6900, 5000], ['Ilha Comprida', 3850, 5500], ['Terra Negra', 8600, 5450], ['Ilha das Palmas', 2750, 740], ['Ilha da Baleia', 2370, 3720]];
+const SUB0 = [['Costa da Garra', 900, 1700], ['Foz Verde', 1200, 4900], ['Baía Funda', 1700, 2900], ['Ilha do Vulcão', 4300, 1350], ['Os Três Dentes', 3130, 2870], ['Grande Dente', 5100, 3500], ['Ilha do Gancho', 6750, 1200], ['As Gêmeas', 8230, 2850], ['Colar de Pérolas', 6900, 5000], ['Ilha Comprida', 3850, 5500], ['Terra Negra', 8600, 5450], ['Ilha das Palmas', 2750, 740], ['Ilha da Baleia', 2370, 3720]];
 const MK0 = [
   ['arco', 2690, 1960], ['dente', 3050, 2740], ['dente', 3215, 2850], ['dente', 3130, 3015], ['baleia', 2300, 3850], ['baleia', 6450, 1760], ['circulo', 4960, 3700], ['circulo', 1500, 1000],
   ['piramide', 1300, 4880], ['arvore', 8230, 3420], ['arvore', 3450, 5700], ['naufragio', 6900, 5560], ['naufragio', 7820, 2130], ['farol', 7190, 270], ['farol', 5900, 3700], ['caveira', 8470, 5600], ['caveira', 1650, 650],
