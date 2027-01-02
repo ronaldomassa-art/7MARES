@@ -123,3 +123,4 @@ blockquote{margin:0 0 10px;background:#fff0d2;color:#2c1a12;border-radius:4px 16
 #where .tru{background:#12805f;border-radius:9px;padding:2px 8px;margin-left:8px;font-size:13px}
 
 .star{flex:0 0 44px;width:44px;height:44px;display:grid;place-items:center;background:none;color:inherit;margin-left:-8px}.star path{fill:none;stroke:#8fb6b8}.star.on path{fill:var(--gold);stroke:var(--gold)}.star:active{transform:scale(.88)}.row small.fala{font-style:italic;color:#ffe9c4}
+#bFast{position:absolute;left:14px;bottom:14px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:rgba(5,38,46,.72);color:#dff;box-shadow:0 3px 10px rgba(0,20,30,.35)}#bFast.on{background:var(--gold);color:#3a2408}#bFast:disabled{opacity:.35}#bFast[hidden]{display:none}#bFast:active{transform:scale(.93)}
